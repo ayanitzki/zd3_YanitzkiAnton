@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v5.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v5.0": {
+      "zd3_YanitzkiAnton/1.0.0": {
+        "runtime": {
+          "zd3_YanitzkiAnton.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "zd3_YanitzkiAnton/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
